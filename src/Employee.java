@@ -3,17 +3,20 @@ public class Employee {
     private String empName;
     private String empCity;
     private static String organizationName = "TCS";
+    private static int countOfEmployees = 0;
 
     Employee(){
         this.empId = 12314;
         this.empName = "Omkar";
         this.empCity = "Pune";
+        countOfEmployees++;
     }
 
     Employee(int empId, String empName, String empCity){
         this.empId = empId;
         this.empName = empName;
         this.empCity = empCity;
+        countOfEmployees++;
     }
 
     public int getEmpId() {
@@ -56,13 +59,13 @@ public class Employee {
                 + "\n emp id : " + empId
                 + "\n emp name : " + empName
                 + "\n emp city : " + empCity
-                + "\n organization name : " + organizationName);
+                + "\n organization name : " + organizationName
+                + "\n count of employees : " + countOfEmployees
+        );
     }
-
 //    public static void display(){
 //        IO.println("Display method of Employee called" +
 //                " \n organization name : " +
 //                organizationName);
 //    }
-    
 }
